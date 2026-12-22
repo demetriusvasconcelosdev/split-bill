@@ -15,3 +15,15 @@ The native screen in src/ui consumes expenses rules from src/domain. The state h
 ## Verification
 
 Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Registre R$ 90,00 para Ana e R$ 30,00 para Bruno. A divisão de R$ 120,00 em duas partes resulta em R$ 30,00 a receber para Ana e R$ 30,00 a pagar para Bruno.
+
+_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+
+| Cadastro das despesas | Saldo de cada participante |
+| --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Cadastro das despesas"> | <img src="docs/fluxo/2.png" width="310" alt="Saldo de cada participante"> |
+<!-- /fluxo -->
