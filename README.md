@@ -19,11 +19,11 @@ Run `node --test tests/*.mjs` on Node 24 and `npm run check`.
 <!-- fluxo -->
 ## Fluxo da aplicação
 
-Registre R$ 90,00 para Ana e R$ 30,00 para Bruno. A divisão de R$ 120,00 em duas partes resulta em R$ 30,00 a receber para Ana e R$ 30,00 a pagar para Bruno.
+Registre R$ 90,00 para Ana e R$ 30,00 para Bruno. Cada um deve arcar com R$ 60,00. Ana tem R$ 30,00 a receber e Bruno tem R$ 30,00 a pagar.
 
-_Capturas da interface com React Native Web. Recursos nativos do dispositivo não foram exercitados._
+_Interface executada localmente com React Native Web. A captura não inclui recursos nativos, como notificações e alertas do sistema._
 
-| Cadastro das despesas | Saldo de cada participante |
-| --- | --- |
-| <img src="docs/fluxo/1.png" width="310" alt="Cadastro das despesas"> | <img src="docs/fluxo/2.png" width="310" alt="Saldo de cada participante"> |
+| Cadastro | Primeiro pagamento | Saldos individuais |
+| --- | --- | --- |
+| <img src="docs/fluxo/1.png" width="310" alt="Cadastro"> | <img src="docs/fluxo/2.png" width="310" alt="Primeiro pagamento"> | <img src="docs/fluxo/3.png" width="310" alt="Saldos individuais"> |
 <!-- /fluxo -->
